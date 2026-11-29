@@ -1,4 +1,4 @@
-# Hi, I'm André
+# Hi, I'm André Borges
 
 Software developer from Porto, Portugal. I hold a degree in **Telecommunications and Computer Engineering (LETI)** from ISEP and I build backend and full-stack applications, mostly with **C#/.NET** and now **Java/Spring Boot**.
 
