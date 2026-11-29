@@ -20,13 +20,10 @@ Software developer from Porto, Portugal. I hold a degree in **Telecommunications
 
 ## Courses
 
-### In progress
-
-- [**GitHub Foundations**](https://learn.microsoft.com/training/paths/github-foundations) · Microsoft Learn — Part 1 of 2 completed
-
-### Completed
-
+- [**GitHub Foundations**](https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/) · Microsoft Learn (Nov 2026) — completed both learning paths ([Part 1](https://learn.microsoft.com/en-us/training/paths/github-foundations/) and [Part 2](https://learn.microsoft.com/en-us/training/paths/github-foundations-2/))
 - [**Introduction to Cybersecurity**](https://www.netacad.com/courses/introduction-to-cybersecurity) · Cisco Networking Academy (Nov 2026)
+- [**Build .NET applications with C#**](https://learn.microsoft.com/en-us/training/paths/build-dotnet-applications-csharp/) · Microsoft Learn (Mar 2026)
+- [**Hands-On: C# for Beginners**](https://dometrain.com/course/hands-on-csharp-for-beginners/) · Dometrain (Mar 2026)
 
 ## Tech stack
 
