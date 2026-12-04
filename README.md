@@ -25,6 +25,7 @@ Software developer from Porto, Portugal. I hold a degree in **Telecommunications
 - [**Build .NET applications with C#**](https://learn.microsoft.com/en-us/training/paths/build-dotnet-applications-csharp/) · Microsoft Learn (Mar 2026)
 - [**Hands-On: C# for Beginners**](https://dometrain.com/course/hands-on-csharp-for-beginners/) · Dometrain (Mar 2026)
 - [**Claude Code 101**](https://academy.claude.com/badges/bc6b0392-80ae-42e1-af4a-a5d0b3911fd9) · Anthropic Academy (Dec 2026)
+- [**Introduction to Model Context Protocol**](https://academy.claude.com/courses/introduction-to-model-context-protocol) · Anthropic Academy (Dec 2026)
 
 ## Tech stack
 
